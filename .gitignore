@@ -1,0 +1,40 @@
+# Dart / Pub
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+.pub-preload-cache/
+build/
+doc/api/
+pubspec.lock
+
+# Coverage
+coverage/
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.buildlog/
+.history
+
+# IntelliJ / JetBrains
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+.classpath
+.project
+.settings/
+
+# AI related
+.agents/rules/personal-*
+.agents/skills/personal-*
+/.agent-shell/
+
