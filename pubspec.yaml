@@ -1,6 +1,7 @@
 name: another_tar
 description: A pure Dart library for reading and extracting TAR archives in a random-access fashion without extracting the entire archive.
 version: 0.1.0
+homepage: https://github.com/CodeMinion/another_tar
 
 environment:
   sdk: ^3.0.0
